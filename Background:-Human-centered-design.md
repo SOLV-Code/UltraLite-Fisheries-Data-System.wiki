@@ -1,7 +1,20 @@
+## Key Concepts
+
+* focus on developing tools/systems the help actual people get tasks done in their real work environment, rather than working towards some hypothetically optimal technological solution
+
+* A highly sophisticated data visualization tool designed to support complex fisheries decision will not become part of the operational routine if it is not fed with the required data in a timely manner. A fundamental bottleneck is the information flow from raw data into the tool, and the whole decision support process will fail if it is based on unrealistic expectations of individual contributions to the information system.
+
+* In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individual in the stock assessment programs.  -> technical improvements, new software can save some time in the long run, but require time commitments in the short term that are often not feasible. -> need to work with existing tools that contributors are comfortable with
+
+
+
+
 
 ## Extracts from selected papers
 
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
+
+Gasson, Susan. (2003). Human-Centered Vs. User-Centered Approaches to Information System Design. Journal of Information Technology Theory and Application (JITTA). 5. 29-46. [Available online](https://www.researchgate.net/profile/Susan-Gasson/publication/238691576_Human-Centered_Vs_User-Centered_Approaches_to_Information_System_Design/links/00b4953bc772cd9b81000000/Human-Centered-Vs-User-Centered-Approaches-to-Information-System-Design.pdf)
 
 * *"The main contribution of this paper is to argue that "user-centered" system development methods fail to promote human
 interests because of a goal-directed focus on the closure of predetermined, technical problems. The paper is unusual, in that it
@@ -10,11 +23,8 @@ literatures, as the production of a usable system design. The author critiques a
 
 
 
-Gasson, Susan. (2003). Human-Centered Vs. User-Centered Approaches to Information System Design. Journal of Information Technology Theory and Application (JITTA). 5. 29-46. [Available online](https://www.researchgate.net/profile/Susan-Gasson/publication/238691576_Human-Centered_Vs_User-Centered_Approaches_to_Information_System_Design/links/00b4953bc772cd9b81000000/Human-Centered-Vs-User-Centered-Approaches-to-Information-System-Design.pdf)
+
 
 ### Uebernickel *et al.* (2018) Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects.
-
-
-
 
 Uebernickel, Falk & Brenner, Walter & Hehn, Jennifer & Stoeckli, Emanuel. (2018). Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects. [Available online](https://www.researchgate.net/profile/Emanuel-Stoeckli/publication/326088974_Designing_Human-Centric_Information_Systems_Towards_an_Understanding_of_Challenges_in_Specifying_Requirements_within_Design_Thinking_Projects/links/5c346145299bf12be3b68a81/Designing-Human-Centric-Information-Systems-Towards-an-Understanding-of-Challenges-in-Specifying-Requirements-within-Design-Thinking-Projects.pdf)
