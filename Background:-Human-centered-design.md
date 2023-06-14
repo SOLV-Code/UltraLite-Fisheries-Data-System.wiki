@@ -5,6 +5,7 @@
 * A highly sophisticated data visualization tool designed to support complex fisheries decision will not become part of the operational routine if it is not fed with the required data in a timely manner. A fundamental bottleneck is the information flow from raw data into the tool, and the whole decision support process will fail if it is based on unrealistic expectations of individual contributions to the information system.
 
 * In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individual in the stock assessment programs.  -> technical improvements, new software can save some time in the long run, but require time commitments in the short term that are often not feasible. -> need to work with existing tools that contributors are comfortable with
+* Think of data contributions not as a stand-alone task that happens in isolation, but part of a web of computer-supported activities
 
 
 
@@ -19,7 +20,7 @@ Gasson, Susan. (2003). Human-Centered Vs. User-Centered Approaches to Informatio
 * *"The main contribution of this paper is to argue that "user-centered" system development methods fail to promote human
 interests because of a goal-directed focus on the closure of predetermined, technical problems. The paper is unusual, in that it
 questions the traditional interpretation of human-centeredness found in the [Human-Computer Interaction] HCI and [Information Systems] IS
-literatures, as the production of a usable system design. The author critiques a number of recent developments in human-centered design methods, to examine the extent to which their focus on stakeholders as simply users of technology limits the extent to which they can support organizational work."*
+literatures, as the production of a usable system design. The author critiques a number of recent developments in human-centered design methods, to examine the extent to which their focus on stakeholders as simply users of technology limits the extent to which they can support organizational work."* (p. 30)
 
 
 
