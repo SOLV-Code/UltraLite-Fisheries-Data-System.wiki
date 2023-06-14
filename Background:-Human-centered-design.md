@@ -25,10 +25,19 @@ literatures, as the production of a usable system design. The author critiques a
 * *"A human-entered approach takes the design ‘problem’ from work-participants – this is often embedded in local, organizational practice, rather than seeking a technical solution to a context-free, information-processing problem"* (p. 31).
 * *"Refrigerators hum because everyone knows that refrigerators hum … no-one questions the use of the specific coolant circulation technology that makes them hum. Similarly, computer-based information
 systems are configured in a certain way because it makes technical sense to locate functions in a certain way. No-one questions the impact that this will have upon how people can use the system, until these decisions have been made and the designers turn their attention to making the system “usable”. But, by then, these decisions may fundamentally constrain the ways in which people can perform their work processes"* (p.33)
-
+* *"To embrace the tenets of human-centeredness [...],system stakeholders -- the intended
+"victims and beneficiaries" of the proposed information system (Checkland, 1981) -- should be enabled to negotiate the role and
+purposes of the system with other stakeholders, non-technical as well as technical."* (p.39)
+* *"It is proposed that the two "worlds" of socio-cultural work and technology-interaction are incommensurable. We cannot analyze them using common methods, nor can we derive procedures and methods for producing software that satisfies the needs of both. HCI methods are targeted at closing-down technology-centered problems, rather than opening up a technology-supported system of human-activity for examination and change. In "user-centered" system design approaches, the boundary of inquiry is too limited for designers to consider those aspects of context and socio-cultural significance that would make the system "human-centered".
 
 
 
 ### Uebernickel *et al.* (2018) Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects.
 
 Uebernickel, Falk & Brenner, Walter & Hehn, Jennifer & Stoeckli, Emanuel. (2018). Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects. [Available online](https://www.researchgate.net/profile/Emanuel-Stoeckli/publication/326088974_Designing_Human-Centric_Information_Systems_Towards_an_Understanding_of_Challenges_in_Specifying_Requirements_within_Design_Thinking_Projects/links/5c346145299bf12be3b68a81/Designing-Human-Centric-Information-Systems-Towards-an-Understanding-of-Challenges-in-Specifying-Requirements-within-Design-Thinking-Projects.pdf)
+
+
+
+### References
+
+Checkland, P. 1981. Systems Thinking Systems Practice, John Wiley & Sons, Chichester UK.
