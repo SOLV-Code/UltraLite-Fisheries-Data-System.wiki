@@ -6,7 +6,7 @@
 
 * In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individual in the stock assessment programs.  -> technical improvements, new software can save some time in the long run, but require time commitments in the short term that are often not feasible. -> need to work with existing tools that contributors are comfortable with
 * Think of data contributions not as a stand-alone task that happens in isolation, but part of a web of computer-supported activities
-* Human centered $\neq$ usability
+* Human centered $\neq$ usability (focuses on examining how a single user might use a predefined technical artifact, to determine how to design the artifact to be usable.)
 
 
 
