@@ -10,7 +10,7 @@
 
 * Human-centered design differs from usability studies. In usability studies the analysts/developers examine how a user interacts with a specific tool, in order to find improvements to the tool (e.g., "how can we improve the layout of the data-entry template for the database and how do we best train staff to use the database?"). 
 
-* In human-centered design, the focus shifts to finding the most efficient combination of process and tools to accomplish the actual work requirement. For example, instead of trying to improve just the data entry task, which is only a small component of what needs to be done, try to build a process that makes it feasible for the people who coordinate and implement stock assessment field studies to efficiently share both the data and important context for each data point.
+* In human-centered design, the focus shifts to finding the most efficient combination of process and tools to accomplish the actual work requirement. For example, instead of trying to improve just the data entry task, which is only a small component of what needs to be done, try to build a process that makes it feasible for the people who coordinate and implement stock assessment field studies to efficiently share both the data and important context for each data point with minimal additional burden.
 
 
 
