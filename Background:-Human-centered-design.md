@@ -62,12 +62,6 @@ purposes of the system with other stakeholders, non-technical as well as technic
 
 
 
-### Hehn *et al.* (2018) Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects.
-
-Hehn, Jennifer, Falk Uebernickel,  Emmanuel Stoeckli, and Walter Brenner (2018). Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects. [Available online](https://www.researchgate.net/profile/Emanuel-Stoeckli/publication/326088974_Designing_Human-Centric_Information_Systems_Towards_an_Understanding_of_Challenges_in_Specifying_Requirements_within_Design_Thinking_Projects/links/5c346145299bf12be3b68a81/Designing-Human-Centric-Information-Systems-Towards-an-Understanding-of-Challenges-in-Specifying-Requirements-within-Design-Thinking-Projects.pdf)
-
-
-
 ### Additional References
 
 Checkland, P. 1981. Systems Thinking Systems Practice, John Wiley & Sons, Chichester UK.
