@@ -25,6 +25,8 @@ Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as
 
 * Detailed comparison of *discrete-entity model* and *web model* of design on pages 6-11
 
+* Case study of two data system introductions on pages 12-16
+
 * *"In contrast to the discrete-entity models, which gain simplicity by ignoring the social context of computing developments, web models make explicit the salient connections between a focal technology and its social and political contexts."*(p.3)
 
 * *"When an analyst uses a discrete-entity model to understand the computing capabilities of an organization he
