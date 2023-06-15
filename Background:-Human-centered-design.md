@@ -23,7 +23,7 @@
 
 Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as Social Organization. Advances in Computers. 21:2-60. [Available online](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiOu4yNuMT_AhUSIzQIHYQABW0QFnoECA0QAQ&url=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fdocument%3Frepid%3Drep1%26type%3Dpdf%26doi%3Db64f9efb2a12c8c6f285951106fd3e7b93d092ee&usg=AOvVaw1oTRFv_Uz7oaq74HbWKEn_)
 
-* Detailed comparison of *discrete-entity model* and *web model* of design on pages 6-9
+* Detailed comparison of *discrete-entity model* and *web model* of design on pages 6-11
 
 * *"In contrast to the discrete-entity models, which gain simplicity by ignoring the social context of computing developments, web models make explicit the salient connections between a focal technology and its social and political contexts."*(p.3)
 
