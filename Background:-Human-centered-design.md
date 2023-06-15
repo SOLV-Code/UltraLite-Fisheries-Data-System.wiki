@@ -48,7 +48,7 @@ Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as
 
 * *"discrete-entity vs. web"*
 * *"Analysts who use a discrete-entity model explain the occurrence of difficulties in realizing the direct benefits of new computing technologies and the occurrence of unexpected negative side effects or outright failures  by attributing blame to a set of discretely identifiable causes: the operating managers were inadequate; the
-computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc." (p.3)
+computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc."* (p.3)
 
 
 
