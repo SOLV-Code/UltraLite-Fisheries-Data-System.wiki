@@ -6,7 +6,7 @@
 
 * In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individual in the stock assessment programs.  -> technical improvements, new software can save some time in the long run, but require time commitments in the short term that are often not feasible. -> need to work with existing tools that contributors are comfortable with
 
-* Think of data contributions not as a stand-alone task that happens in isolation, but part of a web of computer-supported activities
+* Think of data contributions not as a stand-alone task that happens in isolation, but part of a web of computer-supported activities (Kling and Scacchi 1982)
 
 * Human-centered design differs from usability studies. In usability studies the analysts/developers examine how a user interacts with a specific tool, in order to find improvements to the tool (e.g., "how can we improve the layout of the data-entry template for the database and how do we best train staff to use the database?"). 
 
@@ -42,8 +42,10 @@ purposes of the system with other stakeholders, non-technical as well as technic
 
 Hehn, Jennifer, Falk Uebernickel,  Emmanuel Stoeckli, and Walter Brenner (2018). Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects. [Available online](https://www.researchgate.net/profile/Emanuel-Stoeckli/publication/326088974_Designing_Human-Centric_Information_Systems_Towards_an_Understanding_of_Challenges_in_Specifying_Requirements_within_Design_Thinking_Projects/links/5c346145299bf12be3b68a81/Designing-Human-Centric-Information-Systems-Towards-an-Understanding-of-Challenges-in-Specifying-Requirements-within-Design-Thinking-Projects.pdf)
 
+### Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization
 
+Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as Social Organization. Advances in Computers. 21:2-60. [Available online](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiOu4yNuMT_AhUSIzQIHYQABW0QFnoECA0QAQ&url=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fdocument%3Frepid%3Drep1%26type%3Dpdf%26doi%3Db64f9efb2a12c8c6f285951106fd3e7b93d092ee&usg=AOvVaw1oTRFv_Uz7oaq74HbWKEn_)
 
-### References
+### Additional References
 
 Checkland, P. 1981. Systems Thinking Systems Practice, John Wiley & Sons, Chichester UK.
