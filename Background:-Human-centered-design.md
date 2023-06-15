@@ -19,6 +19,27 @@
 
 ## Extracts from selected papers
 
+### Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization
+
+Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as Social Organization. Advances in Computers. 21:2-60. [Available online](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiOu4yNuMT_AhUSIzQIHYQABW0QFnoECA0QAQ&url=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fdocument%3Frepid%3Drep1%26type%3Dpdf%26doi%3Db64f9efb2a12c8c6f285951106fd3e7b93d092ee&usg=AOvVaw1oTRFv_Uz7oaq74HbWKEn_)
+
+* Detailed comparison of *discrete-entity model* and *web model* of design on pages 6-9
+
+* *"In contrast to the discrete-entity models, which gain simplicity by ignoring the social context of computing developments, web models make explicit the salient connections between a focal technology and its social and political contexts."*(p.3)
+
+* *"When an analyst uses a discrete-entity model to understand the computing capabilities of an organization he
+usually begins by asking, `What kind of equipment and facilities do they have?`"* (p.9)
+
+* *"In contrast, analysts using a web model begin by asking: `What kinds of things do people do here?`"* (p.9)
+
+* *"Analysts who use a discrete-entity model explain the occurrence of difficulties in realizing the direct benefits of new computing technologies and the occurrence of unexpected negative side effects or outright failures  by attributing blame to a set of discretely identifiable causes: the operating managers were inadequate; the
+computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc."* (p.3)
+
+
+* *"The formal goals of an organization are a fair-to-poor guide for learning what it does. The formal procedures of an organization provide a fair-to-poor guide to the way things are done. The formal features of a computer system are a fair-to-poor guide to what it can do and how it is used."* (p. 8).
+
+
+
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
 
 Gasson, Susan. (2003). Human-Centered Vs. User-Centered Approaches to Information System Design. Journal of Information Technology Theory and Application (JITTA). 5. 29-46. [Available online](https://www.researchgate.net/profile/Susan-Gasson/publication/238691576_Human-Centered_Vs_User-Centered_Approaches_to_Information_System_Design/links/00b4953bc772cd9b81000000/Human-Centered-Vs-User-Centered-Approaches-to-Information-System-Design.pdf)
@@ -42,25 +63,6 @@ purposes of the system with other stakeholders, non-technical as well as technic
 ### Hehn *et al.* (2018) Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects.
 
 Hehn, Jennifer, Falk Uebernickel,  Emmanuel Stoeckli, and Walter Brenner (2018). Designing Human-Centric Information Systems: Towards an Understanding of Challenges in Specifying Requirements within Design Thinking Projects. [Available online](https://www.researchgate.net/profile/Emanuel-Stoeckli/publication/326088974_Designing_Human-Centric_Information_Systems_Towards_an_Understanding_of_Challenges_in_Specifying_Requirements_within_Design_Thinking_Projects/links/5c346145299bf12be3b68a81/Designing-Human-Centric-Information-Systems-Towards-an-Understanding-of-Challenges-in-Specifying-Requirements-within-Design-Thinking-Projects.pdf)
-
-### Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization
-
-Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as Social Organization. Advances in Computers. 21:2-60. [Available online](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiOu4yNuMT_AhUSIzQIHYQABW0QFnoECA0QAQ&url=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fdocument%3Frepid%3Drep1%26type%3Dpdf%26doi%3Db64f9efb2a12c8c6f285951106fd3e7b93d092ee&usg=AOvVaw1oTRFv_Uz7oaq74HbWKEn_)
-
-* Detailed comparison of *discrete-entity model* and *web model* of design on pages 6-9
-
-* *"In contrast to the discrete-entity models, which gain simplicity by ignoring the social context of computing developments, web models make explicit the salient connections between a focal technology and its social and political contexts."*(p.3)
-
-* *"When an analyst uses a discrete-entity model to understand the computing capabilities of an organization he
-usually begins by asking, `What kind of equipment and facilities do they have?`"* (p.9)
-
-* *"In contrast, analysts using a web model begin by asking: `What kinds of things do people do here?`"* (p.9)
-
-* *"Analysts who use a discrete-entity model explain the occurrence of difficulties in realizing the direct benefits of new computing technologies and the occurrence of unexpected negative side effects or outright failures  by attributing blame to a set of discretely identifiable causes: the operating managers were inadequate; the
-computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc."* (p.3)
-
-
-* *"The formal goals of an organization are a fair-to-poor guide for learning what it does. The formal procedures of an organization provide a fair-to-poor guide to the way things are done. The formal features of a computer system are a fair-to-poor guide to what it can do and how it is used."* (p. 8).
 
 
 
