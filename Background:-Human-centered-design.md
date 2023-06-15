@@ -46,6 +46,12 @@ Hehn, Jennifer, Falk Uebernickel,  Emmanuel Stoeckli, and Walter Brenner (2018).
 
 Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as Social Organization. Advances in Computers. 21:2-60. [Available online](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiOu4yNuMT_AhUSIzQIHYQABW0QFnoECA0QAQ&url=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fdocument%3Frepid%3Drep1%26type%3Dpdf%26doi%3Db64f9efb2a12c8c6f285951106fd3e7b93d092ee&usg=AOvVaw1oTRFv_Uz7oaq74HbWKEn_)
 
+* *"discrete-entity vs. web"*
+* *"Analysts who use a discrete-entity model explain the occurrence of difficulties in realizing the direct benefits of new computing technologies and the occurrence of unexpected negative side effects or outright failures  by attributing blame to a set of discretely identifiable causes: the operating managers were inadequate; the
+computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc." (p.3)
+
+
+
 ### Additional References
 
 Checkland, P. 1981. Systems Thinking Systems Practice, John Wiley & Sons, Chichester UK.
