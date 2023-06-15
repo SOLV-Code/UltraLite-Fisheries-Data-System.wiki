@@ -54,6 +54,12 @@ computer used was too small or cumbersome; promised data were not available; use
 
 * Detailed comparison of *discrete-entity model* and *web model* of design on pages 6-9
 
+* *"The formal goals of an organization are a fair-to-poor guide for
+learning what it does. The formal procedures of an organization provide a
+fair-to-poor guide to the way things are done. The formal features of a
+computer system are a fair-to-poor guide to what it can do and how it is
+used."* (p. 8).
+
 
 ### Additional References
 
