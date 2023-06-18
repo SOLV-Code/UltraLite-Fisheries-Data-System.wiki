@@ -4,11 +4,13 @@
 
 * A highly sophisticated data visualization tool designed to support complex fisheries decision will not become part of the operational routine if it is not fed with the required data in a timely manner. A fundamental bottleneck is the information flow from raw data into the tool, and the whole decision support process will fail if it is based on unrealistic expectations of individual contributions to the information system.
 
-
-
 * Think of data contributions not as a stand-alone task that happens in isolation, but part of a web of computer-supported activities, and for each specific product, such as a summary report or model input file, think about the full *production lattice*, which includes all the people, data collection, review steps, and computer-based tools (Kling and Scacchi 1982). When all the pieces of the production lattice work smoothly together, they are generally invisible to the end-users and the successful product is credited to the *program* that handles the final step (e.g., "this new database program created a really useful dashboard"). When the final product is incomplete, or delayed, or out-of-date, the blame typically gets assigned to *people* ("X didn't enter the data right, Y was on leave so the updates weren't signed off in time, Z doesn't have the right database version to generate the dashboard"). 
 
 * In human-centered design we look at the whole production lattice, and the focus shifts to finding the most efficient combination of process and tools to accomplish the actual work requirement. For example, instead of trying to improve just the data entry task, which is only a small component of what needs to be done, try to build a process that makes it feasible for the people who coordinate and implement stock assessment field studies to efficiently share both the data and important context for each data point with minimal additional burden.
+
+* When a data management system is designed as a discrete entity, with a focus on technical sophistication, then it comes with the implicit assumption that all the other components of the production lattice will just fall into place, or can be ordered to "just make it so". This amounts to assuming a best case scenario, where every person in the sequence from doing the surveys to the final estimates will have time available, will allocate available time to this task rather than another, and will have the required software and hardware to do the task when they make time for it.
+
+* Human-centered design -> look at whole production lattice, and ask "what is likely"
 
 * Human-centered design differs from usability studies. In usability studies the analysts/developers examine how a user interacts with a specific tool, in order to find improvements to the tool (e.g., "how can we improve the layout of the data-entry template for the database and how do we best train staff to use the database?"). (Gasson 2003)
 
@@ -36,13 +38,12 @@ usually begins by asking, `What kind of equipment and facilities do they have?`"
 
 * *"In contrast, analysts using a web model begin by asking: `What kinds of things do people do here?`"* (p.9)
 
-* *"Analysts who use a discrete-entity model explain the occurrence of difficulties in realizing the direct benefits of new computing technologies and the occurrence of unexpected negative side effects or outright failures  by attributing blame to a set of discretely identifiable causes: the operating managers were inadequate; the
-computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc."* (p.3)
+* *"Analysts who use a discrete-entity model explain the occurrence of difficulties in realizing the direct benefits of new computing technologies and the occurrence of unexpected negative side effects or outright failures  by attributing blame to a set of discretely identifiable causes: the operating managers were inadequate; the computer used was too small or cumbersome; promised data were not available; users were disinterested; there was insufficient support from top managers; etc."* (p.3)
 
 
 * *"The formal goals of an organization are a fair-to-poor guide for learning what it does. The formal procedures of an organization provide a fair-to-poor guide to the way things are done. The formal features of a computer system are a fair-to-poor guide to what it can do and how it is used."* (p. 8).
 
-
+* *"Discrete-entity models indicate what may happen under the best of circumstances. The web models are best suited to ask what is likely."*
 
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
 
