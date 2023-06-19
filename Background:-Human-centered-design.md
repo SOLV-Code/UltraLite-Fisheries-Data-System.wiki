@@ -1,6 +1,6 @@
 ## Key Concepts
 
-* Human-Centered design focuses on developing tools/systems that help actual people get *work* done in their real work environment, rather than building some hypothetically optimal technological solution for *individual tasks*
+* Human-Centered design focuses on developing tools/systems that help actual people get *work* done in their real work environment, rather than building some hypothetically optimal technological solution for *individual tasks*.
 
 * A highly sophisticated data visualization tool designed to support complex fisheries decision will not become part of the operational routine if it is not fed with the required data in a timely manner. A fundamental bottleneck is the information flow from raw data into the tool, and the whole decision support process will fail if it is based on unrealistic expectations of individual contributions to the information system.
 
