@@ -45,8 +45,12 @@ usually begins by asking, `What kind of equipment and facilities do they have?`"
 
 * *"Discrete-entity models indicate what may happen under the best of circumstances. The web models are best suited to ask what is likely."*
 
-* From a 1970s case study: *"Automated data validation emerged as a necessary condition for ensuring the proper operation of production systems. Data had to be checked by each program to determine if they were appropriate and whether they should be treated as regular or exceptional. The major portion of most of the modem production systems at INSURE had been designed and implemented specifically to handle exceptional or errant cases. As one software
+* From a 1970s case study: 
+   * "Automated data validation emerged as a necessary condition for ensuring the proper operation of production systems. Data had to be checked by each program to determine if they were appropriate and whether they should be treated as regular or exceptional. The major portion of most of the modem production systems at INSURE had been designed and implemented specifically to handle exceptional or errant cases. As one software
 systems manager noted, `90% of our code is devoted to handling 5% of the cases.`"*
+   * "Even within a firm that has major organizational and financial commitments to data base management (as well as computing), there still are not
+enough skilled people, much less, sufficient time, inclination, and budget to convert old production systems, maintain currently operational systems,
+and develop new systems as desired."*
 
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
 
