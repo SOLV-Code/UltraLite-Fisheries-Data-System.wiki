@@ -44,6 +44,8 @@ usually begins by asking, `What kind of equipment and facilities do they have?`"
 * *"The formal goals of an organization are a fair-to-poor guide for learning what it does. The formal procedures of an organization provide a fair-to-poor guide to the way things are done. The formal features of a computer system are a fair-to-poor guide to what it can do and how it is used."* (p. 8).
 
 * *"Discrete-entity models indicate what may happen under the best of circumstances. The web models are best suited to ask what is likely."*
+* From a 1970s case study: *"Automated data validation emerged as a necessary condition for ensuring the proper operation of production systems. Data had to be checked by each program to determine if they were appropriate and whether they should be treated as regular or exceptional. The major portion of most of the modem production systems at INSURE had been designed and implemented specifically to handle exceptional or errant cases. As one software
+systems manager noted, '90% of our code is devoted to handling 5% of the cases.'"*
 
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
 
