@@ -52,6 +52,10 @@ systems manager noted, `90% of our code is devoted to handling 5% of the cases.`
 enough skilled people, much less, sufficient time, inclination, and budget to convert old production systems, maintain currently operational systems,
 and develop new systems as desired."*
 
+* Five core propositions (with our brief description):
+   * `The Provision of Computing Services Is Specialized`: Requirements and challenges for data management depend on the specific situation at each organization (types of tasks, types of data, existing systems and processes, staff)
+   * `The History of Commitments Constrains Present Choices`:
+
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
 
 Gasson, Susan. (2003). Human-Centered Vs. User-Centered Approaches to Information System Design. Journal of Information Technology Theory and Application (JITTA). 5. 29-46. [Available online](https://www.researchgate.net/profile/Susan-Gasson/publication/238691576_Human-Centered_Vs_User-Centered_Approaches_to_Information_System_Design/links/00b4953bc772cd9b81000000/Human-Centered-Vs-User-Centered-Approaches-to-Information-System-Design.pdf)
