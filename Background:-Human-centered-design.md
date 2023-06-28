@@ -23,6 +23,10 @@
 
 ## Extracts from selected papers
 
+### Fujita, Rod (2021) The assessment and management of data limited fisheries: Future directions
+
+Fujita, Rod (2021) The assessment and management of data limited fisheries: Future directions, Marine Policy, Volume 133, 104730. [Available online](https://www.sciencedirect.com/science/article/abs/pii/S0308597X21003419)
+
 ### Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization
 
 Kling, Rob and Walt Scacchi (1982). The Web of Computing: Computer Technology as Social Organization. Advances in Computers. 21:2-60. [Available online](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiOu4yNuMT_AhUSIzQIHYQABW0QFnoECA0QAQ&url=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fdocument%3Frepid%3Drep1%26type%3Dpdf%26doi%3Db64f9efb2a12c8c6f285951106fd3e7b93d092ee&usg=AOvVaw1oTRFv_Uz7oaq74HbWKEn_)
