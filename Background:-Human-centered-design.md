@@ -49,6 +49,8 @@ usually begins by asking, `What kind of equipment and facilities do they have?`"
 
 * *"Discrete-entity models indicate what may happen under the best of circumstances. The web models are best suited to ask what is likely."*
 
+* *"computing innovations have to fit the career contingencies and work style of local participants as well as system configurations and organizational procedures."*
+
 * From a 1970s case study: 
    * *"Automated data validation emerged as a necessary condition for ensuring the proper operation of production systems. Data had to be checked by each program to determine if they were appropriate and whether they should be treated as regular or exceptional. The major portion of most of the modem production systems at INSURE had been designed and implemented specifically to handle exceptional or errant cases. As one software
 systems manager noted, `90% of our code is devoted to handling 5% of the cases.`"*
@@ -58,7 +60,11 @@ and develop new systems as desired."*
 
 * Five core propositions (with our brief description):
    * `The Provision of Computing Services Is Specialized`: Requirements and challenges for data management depend on the specific situation at each organization (types of tasks, types of data, existing systems and processes, staff)
-   * `The History of Commitments Constrains Present Choices`:
+   * `The History of Commitments Constrains Present Choices`: Updates or changes to an organization's established information systems usually need to be implemented while existing staff have to keep the original tools going (i.e., try to minimize disruptions in the delivery of data products) , so they tend to be incremental add-ons that match existing skill sets.
+   * `Narrow Incentives and Opportunities Motivate Choices`: Key individuals contributing to an organization's data management sequence will be motivated to tackle transition challenges if they can see a very direct benefit to themselves (e.g., streamline their specific tasks, gain valuable skills that would be an asset when moving to the next job, likely to impress key managers)
+   * `Macrostructural Patterns Influence the Character of Local Computing`: Development and uptake of data system improvements will progress when there is a link to career options and professional advancement of local contributors. However, if they see few such oppportunities, *"then innovation, as well as the ease with which local computing systems will be used and kept operational, will decline, and the systems will become less well understood, more demanding to use, and more costly to sustain."*
+   * `Computing Systems Evolve through Fitting and Packaging`: *"Computing work is an ensemble of computing tasks. Existing task chains can become tangled and knotted when they interlink. This disordering occurs when participants alter, plug up, or bypass established workflows. Administrative discretion in handling an "exceptional
+situation" might entail skipping regular events or states in a task chain.* **A task chain can be unclogged through congenial, covert, or coercive negotiation between the affected participants. Another important way to unclog recurrently congested work flows is through computing innovation, be it with a new system development or an enhancement to some existing system.***" *.
 
 ### Gasson (2003): Human-Centered Vs. User-Centered Approaches to Information System Design
 
