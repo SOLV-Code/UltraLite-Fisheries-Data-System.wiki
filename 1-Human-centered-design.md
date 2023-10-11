@@ -17,7 +17,8 @@
 
 ## Selected papers (follow the link for extracts)
 
-* [Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Kling-and-Scacchi-(1982)-The-Web-of-Computing:-Computer-Technology-as-Social-Organization)
+* [Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.1:-Kling-and-Scacchi-(1982)-The-Web-of-Computing:-Computer-Technology-as-Social-Organization)
+* [Gasson (2003) Human‐Centered Vs. User‐Centered Approaches to Information System Design](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.2:-Gasson-(2003)-Human%E2%80%90Centered-Vs.-User%E2%80%90Centered-Approaches-to-Information-System-Design)
 
 
 ## Additional References
