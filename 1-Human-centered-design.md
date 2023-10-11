@@ -15,7 +15,7 @@
 * In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individual in the stock assessment programs.  Technical improvements or new software can save some time in the long run, but require time commitments in the short term that are often not feasible. In the short-term, we need to work with existing tools that contributors are comfortable with.
 
 
-## Selected papers
+## Selected papers (follow the link for extracts)
 
 * [Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Kling-and-Scacchi-(1982)-The-Web-of-Computing:-Computer-Technology-as-Social-Organization)
 
