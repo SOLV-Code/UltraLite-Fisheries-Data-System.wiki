@@ -17,7 +17,7 @@
 
 ## Selected papers
 
-* [Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization]()
+* [Kling and Scacchi (1982) The Web of Computing: Computer Technology as Social Organization](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Kling-and-Scacchi-(1982)-The-Web-of-Computing:-Computer-Technology-as-Social-Organization)
 
 
 ## Additional References
