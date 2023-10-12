@@ -12,7 +12,7 @@
 
 * Human-centered design differs from usability studies. In usability studies the analysts/developers examine how a user interacts with a specific tool, in order to find improvements to the tool (e.g., "how can we improve the layout of the data-entry template for the database and how do we best train staff to use the database?"). (Gasson 2003)
 
-* In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individual in the stock assessment programs.  Technical improvements or new software can save some time in the long run, but require time commitments in the short term that are often not feasible. In the short-term, we need to work with existing tools that contributors are comfortable with.
+* In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individuals in the stock assessment programs.  Technical improvements or new software can save some time in the long run, but require time commitments in the short term that are often not feasible. In the short-term, we need to work with existing tools that contributors are comfortable with.
 
 
 ## Selected papers (follow the link for extracts)
