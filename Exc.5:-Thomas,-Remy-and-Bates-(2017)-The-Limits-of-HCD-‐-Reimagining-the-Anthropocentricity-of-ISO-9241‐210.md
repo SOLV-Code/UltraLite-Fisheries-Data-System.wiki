@@ -6,7 +6,7 @@ Vanessa Thomas, Christian Remy and Oliver Bates (2017) The Limits of HCD ‐ Rei
 
 * *"Given the [..] limits of earth’s biophysical systems, we believe that placing human “needs and requirements” at the centre of design decisions no longer feels suficient or appropriate."*
 
-* *"Whilst HCD and its ISO have been eective at delivering some very popular and effective interactive systems, the human-centred approach to design is decidedly narrow."*
+* *"Whilst HCD and its ISO have been effective at delivering some very popular and effective interactive systems, the human-centred approach to design is decidedly narrow."*
 
 * *"Sustainable Interaction Design (SID) begins to shift the focus of design away from the narrow wants and needs of humans, and towards a broader conceptualization of how existing materials and natural resources are influenced by design decisions."*
 
