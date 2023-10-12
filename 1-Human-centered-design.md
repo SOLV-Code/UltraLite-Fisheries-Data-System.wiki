@@ -16,7 +16,7 @@
 
 * The international standard for human-centered design ([ISO-9241-210:2010](https://www.iso.org/standard/77520.html)) identifies six guiding principles: (1) the design is based upon an explicit understanding of users, tasks and environments; (2) users are involved throughout design and development; (3) the design is driven and refined by user-centered evaluation; (4) the process is iterative; (5) the design addresses the whole user experience; (6) the design team includes multidisciplinary skills and perspectives (Maguire 2001; Thomas, Remy and Bates 2017)
 
-* Beyond the specific application to fisheries data compilation we are focusing on here, the fundamental concepts of human-centered design are being re-evaluated and expanded to include considerations like social fairness, carbon footprint, full product life-cycle from manufacture to disposal, . For example, considerations  (Thomas, Remy and Bates 2017)
+* Beyond the specific application to fisheries data compilation we are focusing on here, the fundamental concepts of human-centered design are being re-evaluated and expanded to include considerations like social fairness, carbon footprint, and full product life-cycle from manufacture to disposal (Thomas, Remy and Bates 2017).
 
 ## Selected papers (follow the link for extracts)
 
