@@ -24,7 +24,7 @@
 * [Gasson (2003) Human‐Centered Vs. User‐Centered Approaches to Information System Design](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.2:-Gasson-(2003)-Human%E2%80%90Centered-Vs.-User%E2%80%90Centered-Approaches-to-Information-System-Design)
 * [Bell (2000) Vulnerability and the Aware IS Practitioner: A Reflective Discourse on Unfinished Business](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.3:-Bell-(2000)-Vulnerability-and-the-Aware-IS-Practitioner:-A-Reflective-Discourse-on-Unfinished-Business)
 * [Warren (2000) Critical Thinking and Human Centred Methods in Information Systems](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.4:-Warren-(2000)-Critical-Thinking-and-Human-Centred-Methods-in-Information-Systems)
-* [Thomas, Remy and Bates (2017) The Limits of HCD](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.-5:-Thomas,-Remy-and-Bates-(2017)-The-Limits-of-HCD-%E2%80%90-Reimagining-the-Anthropocentricity-of-ISO-9241%E2%80%90210)
+* [Thomas, Remy and Bates (2017) The Limits of HCD](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.5:-Thomas,-Remy-and-Bates-(2017)-The-Limits-of-HCD-%E2%80%90-Reimagining-the-Anthropocentricity-of-ISO-9241%E2%80%90210)
 
 ## Additional References
 
