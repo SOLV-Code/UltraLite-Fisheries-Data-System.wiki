@@ -29,3 +29,5 @@
 ## Additional References
 
 Checkland, P. 1981. Systems Thinking Systems Practice, John Wiley & Sons, Chichester UK.
+
+Maguire, M. 2001. Methods to support human-centred design. Int. J. Human-Computer Studies (2001) 55, 587-634. Available [online](https://www.sciencedirect.com/science/article/abs/pii/S1071581901905038).
