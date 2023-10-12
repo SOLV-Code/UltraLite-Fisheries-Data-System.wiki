@@ -14,6 +14,9 @@
 
 * In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individuals in the stock assessment programs.  Technical improvements or new software can save some time in the long run, but require time commitments in the short term that are often not feasible. In the short-term, we need to work with existing tools that contributors are comfortable with.
 
+* The international standard for human-centered design ([ISO-9241-210:2010](https://www.iso.org/standard/77520.html)) identifies six guiding principles: (1) the design is based upon an explicit understanding of users, tasks and environments; (2) users are involved throughout design and development; (3) the design is driven and refined by user-centered evaluation; (4) the process is iterative; (5) the design addresses the whole user experience; (6) the design team includes multidisciplinary skills and perspectives (Maguire 2001; Thomas, Remy and Bates 2017)
+
+* Beyond the specific application to fisheries data compilation we are focusing on here, the fundamental concepts of human-centered design are being re-evaluated and expanded to include considerations like social fairness, carbon footprint, full product life-cycle from manufacture to disposal, . For example, considerations  (Thomas, Remy and Bates 2017)
 
 ## Selected papers (follow the link for extracts)
 
