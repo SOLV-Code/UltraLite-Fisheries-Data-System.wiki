@@ -1,6 +1,6 @@
 ## Key Concepts
 
-* Human-Centered design focuses on developing tools/systems that help actual people get *work* done in their real work environment, rather than building some hypothetically optimal technological solution for *individual tasks*.
+* Human-centered design (HCD) focuses on developing tools/systems that help actual people get *work* done in their real work environment, rather than building some hypothetically optimal technological solution for *individual tasks*.
 
 * A highly sophisticated data visualization tool designed to support complex fisheries decision will not become part of the operational routine if it is not fed with the required data in a timely manner. A fundamental bottleneck is the information flow from raw data into the tool, and the whole decision support process will fail if it is based on unrealistic expectations of individual contributions to the information system.
 
@@ -24,6 +24,7 @@
 * [Gasson (2003) Human‐Centered Vs. User‐Centered Approaches to Information System Design](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.2:-Gasson-(2003)-Human%E2%80%90Centered-Vs.-User%E2%80%90Centered-Approaches-to-Information-System-Design)
 * [Bell (2000) Vulnerability and the Aware IS Practitioner: A Reflective Discourse on Unfinished Business](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.3:-Bell-(2000)-Vulnerability-and-the-Aware-IS-Practitioner:-A-Reflective-Discourse-on-Unfinished-Business)
 * [Warren (2000) Critical Thinking and Human Centred Methods in Information Systems](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.4:-Warren-(2000)-Critical-Thinking-and-Human-Centred-Methods-in-Information-Systems)
+* [Thomas, Remy and Bates (2017) The Limits of HCD](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.-5:-Thomas,-Remy-and-Bates-(2017)-The-Limits-of-HCD-%E2%80%90-Reimagining-the-Anthropocentricity-of-ISO-9241%E2%80%90210)
 
 ## Additional References
 
