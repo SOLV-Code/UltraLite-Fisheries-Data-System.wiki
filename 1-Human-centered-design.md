@@ -12,6 +12,8 @@
 
 * Human-centered design differs from usability studies. In usability studies the analysts/developers examine how a user interacts with a specific tool, in order to find improvements to the tool (e.g., "how can we improve the layout of the data-entry template for the database and how do we best train staff to use the database?"). (Gasson 2003)
 
+* Many computer interventions / information systems fail, but common causes for failure are social/organizational, not technical (Bell 2000, Warren 2000).
+
 * In fisheries organizations, barriers to timely data contribution include some technical issues (e.g. software compatibility, learning curve for database interface) but often go beyond any specific challenge with the particular data set. Most commonly it is matter of the total workload faced by key individuals in the stock assessment programs.  Technical improvements or new software can save some time in the long run, but require time commitments in the short term that are often not feasible. In the short-term, we need to work with existing tools that contributors are comfortable with.
 
 * The international standard for human-centered design ([ISO-9241-210:2010](https://www.iso.org/standard/77520.html)) identifies six guiding principles: (1) the design is based upon an explicit understanding of users, tasks and environments; (2) users are involved throughout design and development; (3) the design is driven and refined by user-centered evaluation; (4) the process is iterative; (5) the design addresses the whole user experience; (6) the design team includes multidisciplinary skills and perspectives (Maguire 2001; Thomas, Remy and Bates 2017)
