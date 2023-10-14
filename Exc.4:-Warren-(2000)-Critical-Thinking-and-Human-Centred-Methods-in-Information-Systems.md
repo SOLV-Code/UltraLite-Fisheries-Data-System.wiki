@@ -17,7 +17,7 @@ Lorraine Warren (2000) Critical Thinking and Human Centred Methods in Informatio
 
 * many schools of thought in Information System design, but original developments were rooted in engineering and computer science, with a focus on the technical details of "hard science". Increasingly shifting the focus on the people using the technology, putting humans in the center of the design process, not the technology.
 
-* One school of thought is Critical Systems Theory, which very generally, tries to look at both the "hard" (science, engineering, technical) and "soft" (individuals, organizations, communities) of a system. However, there seems to be wide range of alternative definitions and diverse practical interpretations of CST -> '''p 176 to 180 in this paper'''
+* One school of thought is Critical Systems Theory, which very generally, tries to look at both the "hard" (science, engineering, technical) and "soft" (individuals, organizations, communities) of a system. However, there seems to be wide range of alternative definitions and diverse practical interpretations of CST -> `p 176 to 180 in this paper`
 
 * *"CST has been subject to critique at both the practical and the theoretical levels. Practically, CST presents a complex set of commitments for researchers or practitioners to operationalise. One of the best-known attempts to put CST into practice is Total Systems Intervention (TSI)."*
 
