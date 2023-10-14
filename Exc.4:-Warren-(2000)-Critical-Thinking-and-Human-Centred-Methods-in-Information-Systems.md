@@ -19,9 +19,17 @@ Lorraine Warren (2000) Critical Thinking and Human Centred Methods in Informatio
 
 * One school of thought is Critical Systems Theory, which very generally, tries to look at both the "hard" (science, engineering, technical) and "soft" (individuals, organizations, communities) of a system. However, there seems to be wide range of alternative definitions and diverse practical interpretations of CST -> `p 176 to 180 in this paper`
 
-* *"CST has been subject to critique at both the practical and the theoretical levels. Practically, CST presents a complex set of commitments for researchers or practitioners to operationalise. One of the best-known attempts to put CST into practice is Total Systems Intervention (TSI)."*
+* *"CST has been subject to critique at both the practical and the theoretical levels. Practically, CST presents a complex set of commitments for researchers or practitioners to operationalise. One of the best-known attempts to put CST into practice is Total Systems Intervention (TSI)."*  However, there also seems to be a lot of debate over definitions and practical interpretations -> `p 180 to 183 in this paper`
 
-* Case Study: computing services at medium-sized university
+### Case Study of CST/TSI implementation: improving delivery of computing services at medium-sized university
+
+* *"Looking back to the problem situation and examining the new system, it would be easy to say, “well surely that’s obvious! I could have got there without any elaborate CST/TSI process to help me!”. Whilst no-one can determine whether that is true or not, such a response rather misses the point. It was clear to most people concerned right from the outset that as part of becoming more customer centred, information flows within the ACSU and between the ACSU and its customers would have to be improved, and that the reception area was rather chaotic in appearance and function. What was important was that the new design was analysed, designed and implemented by all the ACSU staff for themselves, to give a sense of ownership, and a stake in the success of the new system. There were early calls from some staff to just install some proprietary logging software and train staff in the use of that — but that seemed like a very reductionist, ‘firefighting’ response, which would not yield the benefits of a more systemic intervention."*
+
+* *"Having decided to carry out the project in a systemic manner, the question arose of how we would reflect on our own practice. It is clear from the literature that TSI is flawed, we accepted that much, but felt that, to echo Jackson, it still had some value in enabling the spirit of CST to come through in our efforts."*
+
+* *"TSI begins with a creativity phase, which goes on from general information gathering, through standard techniques such as observation, interviews, focus groups, documentary search and so on. This was carried out, in large part by the researchers, and is reflected in the description of the problem situation given above. Project planning meetings were used however, to give the ACSU staff an early opportunity to become involved by discussing their perceptions of the problem situation. It was fairly clear from these discussions that there was overall general agreement that the project needed to be undertaken, and that there was a need to make improvements. There were different views over how the project should proceed, particularly between different groupings within the ACSU staff, but no serious disagreements were evident — just the everyday fairly jocular ‘rough and tumble’ of organisational life!*"
+
+
 
 ### References
 OASIG Study (1996) Why do IT Projects so often Fail, OR Newsletter 309, 12-16
