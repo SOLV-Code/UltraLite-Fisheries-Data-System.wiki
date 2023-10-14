@@ -14,7 +14,8 @@ Lorraine Warren (2000) Critical Thinking and Human Centred Methods in Informatio
    * *the lack of (consistent) user involvement with the design and implementation process;*
    * *the (perceived) association of IT developments with redundancies;*
    * *the turbulent economic environment which organizations face.*
-
+* many schools of thought in Information System design, but original developments were rooted in engineering and computer science, with a focus on the technical details of "hard science". Increasingly shifting the focus on the people using the technology, putting humans in the center of the design process, not the technology.
+* Case Study: computing services at medium-sized university
 
 ### References
 OASIG Study (1996) Why do IT Projects so often Fail, OR Newsletter 309, 12-16
