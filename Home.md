@@ -1,6 +1,6 @@
 **Welcome to the UltraLite-Fisheries-Data-System wiki!**
 
 
-* [key concepts](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/1-Human-centered-design) of human-centered design (HCD)
+* [key concepts](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/1-Human-centered-design) of human-centered design (HCD) for information systems
 
 * excerpts of papers we found helpful ([1](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.1:-Kling-and-Scacchi-(1982)-The-Web-of-Computing:-Computer-Technology-as-Social-Organization),[2](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.2:-Gasson-(2003)-Human%E2%80%90Centered-Vs.-User%E2%80%90Centered-Approaches-to-Information-System-Design),[3](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.3:-Bell-(2000)-Vulnerability-and-the-Aware-IS-Practitioner:-A-Reflective-Discourse-on-Unfinished-Business),[4](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.4:-Warren-(2000)-Critical-Thinking-and-Human-Centred-Methods-in-Information-Systems),[5](https://github.com/SOLV-Code/UltraLite-Fisheries-Data-System/wiki/Exc.5:-Thomas,-Remy-and-Bates-(2017)-The-Limits-of-HCD-%E2%80%90-Reimagining-the-Anthropocentricity-of-ISO-9241%E2%80%90210))
